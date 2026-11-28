@@ -1,0 +1,101 @@
+customer_id,first_name,last_name,email,city,state,signup_date,gender,is_active
+1,Arjun,Sharma,arjun.sharma1@example.com,Kochi,Kerala,2023-07-18,Male,True
+2,Arjun,Rao,arjun.rao2@example.com,Mumbai,Maharashtra,2025-04-24,Female,True
+3,Aditya,Gupta,aditya.gupta3@example.com,Bengaluru,Karnataka,2024-10-31,Other,True
+4,Rahul,Rao,rahul.rao4@example.com,Pune,Maharashtra,2023-03-28,Female,True
+5,Aarav,Verma,aarav.verma5@example.com,Kochi,Kerala,2024-05-15,Female,True
+6,Rahul,Kumar,rahul.kumar6@example.com,Mumbai,Maharashtra,2022-07-09,Female,True
+7,Meera,Dutta,meera.dutta7@example.com,Hyderabad,Telangana,2022-03-30,Other,True
+8,Arjun,Mehta,arjun.mehta8@example.com,Mumbai,Maharashtra,2025-02-04,Female,True
+9,Tara,Joshi,tara.joshi9@example.com,Lucknow,Uttar Pradesh,2023-01-29,Other,True
+10,Karan,Panda,karan.panda10@example.com,Mumbai,Maharashtra,2023-04-22,Male,True
+11,Aditi,Joshi,aditi.joshi11@example.com,Delhi,Delhi,2024-01-29,Female,True
+12,Ananya,Das,ananya.das12@example.com,Lucknow,Uttar Pradesh,2025-07-24,Male,True
+13,Karan,Verma,karan.verma13@example.com,Kolkata,West Bengal,2024-02-17,Female,False
+14,Ira,Mishra,ira.mishra14@example.com,Ahmedabad,Gujarat,2023-10-27,Male,True
+15,Vivaan,Kumar,vivaan.kumar15@example.com,Pune,Maharashtra,2023-07-03,Male,True
+16,Nisha,Kumar,nisha.kumar16@example.com,Bengaluru,Karnataka,2025-09-04,Female,True
+17,Aditi,Singh,aditi.singh17@example.com,Hyderabad,Telangana,2022-10-13,Male,True
+18,Ira,Nair,ira.nair18@example.com,Kochi,Kerala,2025-04-12,Female,False
+19,Priya,Joshi,priya.joshi19@example.com,Bengaluru,Karnataka,2022-10-11,Other,True
+20,Vivaan,Reddy,vivaan.reddy20@example.com,Delhi,Delhi,2025-07-09,Male,True
+21,Neha,Dutta,neha.dutta21@example.com,Mumbai,Maharashtra,2024-02-28,Female,True
+22,Aditi,Jain,aditi.jain22@example.com,Hyderabad,Telangana,2025-02-07,Male,True
+23,Arjun,Rao,arjun.rao23@example.com,Hyderabad,Telangana,2025-08-05,Female,True
+24,Neha,Verma,neha.verma24@example.com,Kolkata,West Bengal,2022-01-07,Other,True
+25,Ananya,Jain,ananya.jain25@example.com,Delhi,Delhi,2024-11-05,Male,True
+26,Diya,Jain,diya.jain26@example.com,Lucknow,Uttar Pradesh,2023-02-12,Male,True
+27,Rohan,Rao,rohan.rao27@example.com,Jaipur,Rajasthan,2022-01-02,Other,True
+28,Aarav,Reddy,aarav.reddy28@example.com,Chennai,Tamil Nadu,2023-09-22,Male,True
+29,Nisha,Das,nisha.das29@example.com,Mumbai,Maharashtra,2024-09-22,Male,False
+30,Ira,Singh,ira.singh30@example.com,Delhi,Delhi,2025-09-13,Female,False
+31,Rohan,Nair,rohan.nair31@example.com,Jaipur,Rajasthan,2025-05-27,Female,False
+32,Ira,Gupta,ira.gupta32@example.com,Kochi,Kerala,2023-10-01,Female,False
+33,Meera,Sahu,meera.sahu33@example.com,Jaipur,Rajasthan,2024-07-13,Male,True
+34,Aditya,Kumar,aditya.kumar34@example.com,Bhubaneswar,Odisha,2025-04-19,Other,True
+35,Karan,Sharma,karan.sharma35@example.com,Mumbai,Maharashtra,2025-07-16,Male,True
+36,Vivaan,Kumar,vivaan.kumar36@example.com,Mumbai,Maharashtra,2024-11-18,Male,True
+37,Kavya,Gupta,kavya.gupta37@example.com,Jaipur,Rajasthan,2022-09-28,Other,False
+38,Nisha,Sen,nisha.sen38@example.com,Kolkata,West Bengal,2023-05-13,Female,True
+39,Rahul,Reddy,rahul.reddy39@example.com,Mumbai,Maharashtra,2025-09-11,Female,True
+40,Neha,Sahu,neha.sahu40@example.com,Kochi,Kerala,2022-04-21,Other,True
+41,Arjun,Patel,arjun.patel41@example.com,Pune,Maharashtra,2023-11-26,Male,True
+42,Rahul,Rao,rahul.rao42@example.com,Kolkata,West Bengal,2022-10-15,Female,True
+43,Aditi,Mishra,aditi.mishra43@example.com,Mumbai,Maharashtra,2024-06-26,Other,True
+44,Ira,Sharma,ira.sharma44@example.com,Mumbai,Maharashtra,2023-04-30,Male,True
+45,Kavya,Gupta,kavya.gupta45@example.com,Pune,Maharashtra,2022-05-01,Male,True
+46,Priya,Nair,priya.nair46@example.com,Kolkata,West Bengal,2023-08-08,Female,True
+47,Ira,Bose,ira.bose47@example.com,Delhi,Delhi,2023-01-24,Female,True
+48,Vivaan,Sen,vivaan.sen48@example.com,Kochi,Kerala,2025-01-15,Male,True
+49,Vivaan,Patel,vivaan.patel49@example.com,Lucknow,Uttar Pradesh,2024-09-03,Other,False
+50,Simran,Verma,simran.verma50@example.com,Bhubaneswar,Odisha,2024-11-06,Male,True
+51,Aditya,Dutta,aditya.dutta51@example.com,Mumbai,Maharashtra,2025-10-14,Male,True
+52,Nisha,Mishra,nisha.mishra52@example.com,Lucknow,Uttar Pradesh,2025-05-02,Male,True
+53,Neha,Sen,neha.sen53@example.com,Lucknow,Uttar Pradesh,2024-12-06,Female,False
+54,Rahul,Kumar,rahul.kumar54@example.com,Bengaluru,Karnataka,2023-06-28,Female,True
+55,Diya,Sahu,diya.sahu55@example.com,Chennai,Tamil Nadu,2022-05-29,Male,True
+56,Nisha,Reddy,nisha.reddy56@example.com,Mumbai,Maharashtra,2025-01-06,Male,True
+57,Ishaan,Joshi,ishaan.joshi57@example.com,Mumbai,Maharashtra,2023-05-16,Female,True
+58,Aditi,Rao,aditi.rao58@example.com,Kochi,Kerala,2023-09-12,Other,False
+59,Simran,Sharma,simran.sharma59@example.com,Ahmedabad,Gujarat,2025-02-09,Female,False
+60,Arjun,Singh,arjun.singh60@example.com,Hyderabad,Telangana,2022-08-25,Male,True
+61,Ishaan,Nair,ishaan.nair61@example.com,Hyderabad,Telangana,2025-05-23,Male,True
+62,Rahul,Nair,rahul.nair62@example.com,Jaipur,Rajasthan,2024-09-27,Female,False
+63,Vivaan,Das,vivaan.das63@example.com,Ahmedabad,Gujarat,2024-05-17,Female,True
+64,Saanvi,Singh,saanvi.singh64@example.com,Ahmedabad,Gujarat,2023-06-21,Male,True
+65,Ira,Roy,ira.roy65@example.com,Jaipur,Rajasthan,2022-01-20,Male,True
+66,Ishaan,Rao,ishaan.rao66@example.com,Bhubaneswar,Odisha,2024-01-27,Other,True
+67,Neha,Singh,neha.singh67@example.com,Bhubaneswar,Odisha,2023-09-24,Female,False
+68,Vivaan,Joshi,vivaan.joshi68@example.com,Bengaluru,Karnataka,2025-10-28,Male,True
+69,Meera,Rao,meera.rao69@example.com,Pune,Maharashtra,2025-06-25,Other,True
+70,Karan,Verma,karan.verma70@example.com,Delhi,Delhi,2024-04-24,Male,True
+71,Saanvi,Roy,saanvi.roy71@example.com,Ahmedabad,Gujarat,2023-05-24,Female,True
+72,Arjun,Mehta,arjun.mehta72@example.com,Bhubaneswar,Odisha,2024-08-21,Male,True
+73,Aditi,Joshi,aditi.joshi73@example.com,Hyderabad,Telangana,2023-04-12,Male,True
+74,Rahul,Mehta,rahul.mehta74@example.com,Chennai,Tamil Nadu,2023-07-25,Male,False
+75,Ananya,Joshi,ananya.joshi75@example.com,Ahmedabad,Gujarat,2024-11-09,Female,True
+76,Ira,Kumar,ira.kumar76@example.com,Bhubaneswar,Odisha,2022-08-25,Female,True
+77,Ananya,Patel,ananya.patel77@example.com,Mumbai,Maharashtra,2025-05-06,Female,True
+78,Saanvi,Roy,saanvi.roy78@example.com,Lucknow,Uttar Pradesh,2024-11-13,Male,True
+79,Nisha,Gupta,nisha.gupta79@example.com,Hyderabad,Telangana,2022-04-01,Other,True
+80,Simran,Rao,simran.rao80@example.com,Ahmedabad,Gujarat,2025-10-05,Male,True
+81,Aditya,Kumar,aditya.kumar81@example.com,Lucknow,Uttar Pradesh,2023-10-05,Other,True
+82,Diya,Jain,diya.jain82@example.com,Hyderabad,Telangana,2025-09-27,Female,True
+83,Diya,Rao,diya.rao83@example.com,Delhi,Delhi,2023-01-28,Female,True
+84,Priya,Verma,priya.verma84@example.com,Lucknow,Uttar Pradesh,2025-03-11,Female,True
+85,Aarav,Panda,aarav.panda85@example.com,Hyderabad,Telangana,2023-03-07,Female,True
+86,Tara,Kumar,tara.kumar86@example.com,Kolkata,West Bengal,2024-06-23,Female,True
+87,Simran,Bose,simran.bose87@example.com,Kochi,Kerala,2022-12-14,Other,True
+88,Simran,Dutta,simran.dutta88@example.com,Chennai,Tamil Nadu,2022-07-11,Male,True
+89,Karan,Gupta,karan.gupta89@example.com,Delhi,Delhi,2022-02-20,Male,True
+90,Kavya,Dutta,kavya.dutta90@example.com,Mumbai,Maharashtra,2024-07-21,Female,False
+91,Nisha,Gupta,nisha.gupta91@example.com,Kochi,Kerala,2024-02-26,Female,True
+92,Ishaan,Sharma,ishaan.sharma92@example.com,Mumbai,Maharashtra,2024-05-20,Male,True
+93,Simran,Sahu,simran.sahu93@example.com,Bhubaneswar,Odisha,2025-02-15,Male,False
+94,Arjun,Sahu,arjun.sahu94@example.com,Delhi,Delhi,2024-08-09,Other,True
+95,Ira,Dutta,ira.dutta95@example.com,Chennai,Tamil Nadu,2024-06-25,Other,True
+96,Simran,Roy,simran.roy96@example.com,Jaipur,Rajasthan,2024-07-02,Male,True
+97,Kavya,Sahu,kavya.sahu97@example.com,Hyderabad,Telangana,2023-05-22,Other,True
+98,Simran,Bose,simran.bose98@example.com,Ahmedabad,Gujarat,2023-05-05,Female,True
+99,Diya,Mishra,diya.mishra99@example.com,Hyderabad,Telangana,2023-11-19,Female,False
+100,Aditya,Singh,aditya.singh100@example.com,Delhi,Delhi,2023-04-19,Female,True
